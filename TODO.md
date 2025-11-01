@@ -1,0 +1,2 @@
+- [x] Add z-50 to the nav element class
+- [x] Change ul z-index to z-50 md:z-20 lg:z-20 for responsive behavior
